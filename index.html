@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth & Harmony — Cognitive Function Coaching + AI Coach</title>
+  <meta name="description" content="Cognitive function-based coaching that reveals how your mind actually works — then aligns your life and work with it. Includes 24/7 AI coaching. Faster than traditional coaching. Feels natural. Treats the root cause.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F0E8; --bg-card: #FFFFFF; --bg-alt: #EDE7DE;
+      --border: rgba(74, 101, 128, 0.12);
+      --text: #2D2A26; --text2: #5A5550; --text3: #8A8480;
+      --accent: #C27B5A; --accent-h: #A86548;
+      --blue: #4A6580; --blue-l: #6B8AA8;
+      --sage: #7A9A7E; --sage-l: #A3BFA6;
+      --gold: #C8963E;
+      --radius: 12px;
+      --hfont: 'Playfair Display', Georgia, serif;
+      --bfont: 'Inter', -apple-system, sans-serif;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+    body {
+      font-family: var(--bfont); background: var(--bg);
+      color: var(--text); line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+
+    h1, h2, h3, h4 { font-family: var(--hfont); line-height: 1.2; }
+    h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 800; letter-spacing: -0.5px; }
+    h2 { font-size: clamp(26px, 4.5vw, 42px); font-weight: 700; letter-spacing: -0.3px; }
+    h3 { font-size: 20px; font-weight: 600; }
+
+    .accent { color: var(--accent); }
+    .blue { color: var(--blue); }
+    .sage { color: var(--sage); }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 30px; border-radius: 8px;
+      font-weight: 600; font-size: 15px; font-family: var(--bfont);
+      text-decoration: none; cursor: pointer; border: none;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: var(--accent); color: #FFF;
+      box-shadow: 0 2px 12px rgba(194, 123, 90, 0.25);
+    }
+    .btn-primary:hover { background: var(--accent-h); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent; color: var(--blue);
+      border: 1.5px solid var(--blue);
+    }
+    .btn-outline:hover { background: rgba(74,101,128,0.06); }
+    .btn-lg { padding: 18px 40px; font-size: 16px; }
+
+    /* ── Nav ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(245,240,232,0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+    nav .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: var(--hfont); font-size: 24px; font-weight: 700; color: var(--blue); }
+    .nav-links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--text2); text-decoration: none;
+      font-size: 13px; font-weight: 500; transition: color 0.15s;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ── Section spacing ── */
+    section { padding: 100px 0; }
+    section.alt { background: var(--bg-alt); }
+    section.cta-section { padding: 80px 0; }
+
+    /* ── Hero ── */
+    .hero { padding: 120px 0 100px; text-align: center; }
+    .hero-eyebrow {
+      font-size: 13px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 2px; color: var(--accent); margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 19px; color: var(--text2);
+      max-width: 620px; margin: 24px auto 40px; line-height: 1.8;
+    }
+    .hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    /* ── Analogy Box ── */
+    .analogy-box {
+      margin: 60px auto 0; max-width: 680px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 36px;
+      text-align: left;
+    }
+    .analogy-box .label {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.5px; color: var(--accent); margin-bottom: 12px;
+    }
+    .analogy-box .quote {
+      font-size: 17px; font-style: italic; line-height: 1.7;
+      color: var(--text2); margin-bottom: 8px;
+    }
+    .analogy-box .attribution {
+      font-size: 13px; color: var(--text3);
+    }
+
+    /* ── Trust Bar ── */
+    .trust-bar {
+      text-align: center; padding: 48px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .trust-bar .label {
+      font-size: 12px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 1.5px; color: var(--text3); margin-bottom: 24px;
+    }
+    .trust-items {
+      display: flex; gap: 48px; justify-content: center;
+      align-items: center; flex-wrap: wrap;
+    }
+    .trust-item { text-align: center; }
+    .trust-item .icon { font-size: 28px; margin-bottom: 6px; }
+    .trust-item .title { font-size: 13px; font-weight: 600; color: var(--text2); }
+
+    /* ── Comparison Grid ── */
+    .compare-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+      border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; margin-top: 48px;
+    }
+    .compare-col { padding: 40px 32px; }
+    .compare-col.bad { background: #FDF7F5; }
+    .compare-col.good { background: var(--bg-card); }
+    .compare-col h3 { font-size: 16px; margin-bottom: 20px; font-family: var(--bfont); font-weight: 700; }
+    .compare-item { padding: 10px 0; font-size: 14px; color: var(--text2); display: flex; gap: 8px; align-items: flex-start; }
+    .compare-item .icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+    /* ── Cards ── */
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; }
+    .card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.05); }
+
+    /* ── Grids ── */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+    /* ── Section headers ── */
+    .section-header { text-align: center; margin-bottom: 56px; }
+    .section-header h2 { margin-bottom: 14px; }
+    .section-header p { color: var(--text2); font-size: 17px; max-width: 560px; margin: 0 auto; line-height: 1.8; }
+
+    /* ── Problem ── */
+    .problem-card { text-align: center; }
+    .problem-card .emoji { font-size: 36px; margin-bottom: 14px; }
+    .problem-card h3 { font-size: 17px; margin-bottom: 8px; font-family: var(--bfont); font-weight: 600; }
+    .problem-card p { color: var(--text2); font-size: 14px; line-height: 1.8; }
+
+    /* ── Distinction Cards ── */
+    .distinction-card { text-align: center; }
+    .distinction-card .big-icon { font-size: 40px; margin-bottom: 16px; }
+    .distinction-card h3 { font-size: 18px; margin-bottom: 8px; }
+    .distinction-card p { color: var(--text2); font-size: 14px; line-height: 1.8; }
+
+    /* ── Energy Table ── */
+    .energy-table {
+      width: 100%; border-collapse: collapse; margin-top: 24px;
+      font-size: 14px;
+    }
+    .energy-table th {
+      text-align: left; padding: 12px 16px;
+      font-weight: 600; color: var(--text); font-size: 12px;
+      text-transform: uppercase; letter-spacing: 0.5px;
+      border-bottom: 2px solid var(--border);
+    }
+    .energy-table td {
+      padding: 12px 16px; border-bottom: 1px solid var(--border);
+      color: var(--text2);
+    }
+    .energy-table tr:last-child td { border-bottom: none; }
+    .energy-table .check { color: var(--sage); font-weight: 700; }
+    .energy-table .cross { color: var(--accent); }
+
+    /* ── Root Cause Table ── */
+    .root-table {
+      width: 100%; border-collapse: collapse; margin-top: 16px;
+    }
+    .root-table th {
+      text-align: left; padding: 14px 16px;
+      background: var(--bg-alt); font-size: 12px;
+      text-transform: uppercase; letter-spacing: 0.5px;
+      font-weight: 700; color: var(--text);
+    }
+    .root-table td {
+      padding: 14px 16px; font-size: 14px;
+      border-bottom: 1px solid var(--border); color: var(--text2);
+    }
+    .root-table tr:last-child td { border-bottom: none; }
+    .root-table .root { color: var(--sage); font-weight: 600; }
+
+    /* ── Method ── */
+    .method-step { text-align: center; padding: 0 12px; }
+    .method-step .step-num {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--sage); color: #FFF;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; font-weight: 700; font-family: var(--hfont);
+      margin: 0 auto 20px;
+    }
+    .method-step h3 { margin-bottom: 8px; font-size: 18px; }
+    .method-step p { color: var(--text2); font-size: 14px; line-height: 1.8; }
+
+    /* ── Services (4-column on desktop) ── */
+    .service-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 32px 24px;
+      transition: all 0.2s; display: flex; flex-direction: column;
+    }
+    .service-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
+    .service-card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 4px 24px rgba(194, 123, 90, 0.1);
+    }
+    .service-card.ai-featured {
+      border-color: var(--blue);
+      box-shadow: 0 4px 24px rgba(74,101,128,0.1);
+      position: relative;
+    }
+    .service-card.ai-featured::before {
+      content: '24/7 AI';
+      position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
+      background: var(--blue); color: #FFF;
+      padding: 4px 14px; border-radius: 50px;
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.5px; white-space: nowrap;
+    }
+    .service-tag {
+      display: inline-block; padding: 4px 14px; border-radius: 50px;
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 1px; margin-bottom: 16px;
+      background: rgba(194, 123, 90, 0.1); color: var(--accent);
+    }
+    .service-card h3 { margin-bottom: 8px; font-size: 20px; }
+    .service-card .desc { color: var(--text2); font-size: 14px; line-height: 1.7; margin-bottom: 24px; flex: 1; }
+    .service-card .price { font-size: 28px; font-weight: 700; font-family: var(--hfont); color: var(--blue); margin-bottom: 16px; }
+    .service-card .price span { font-size: 15px; font-weight: 500; color: var(--text3); }
+    .service-features { list-style: none; margin-bottom: 24px; }
+    .service-features li { padding: 6px 0; font-size: 13px; color: var(--text2); display: flex; align-items: center; gap: 8px; }
+    .service-features li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--sage); flex-shrink: 0; }
+
+    /* ── Full Comparison Table ── */
+    .full-compare { overflow-x: auto; margin-top: 32px; }
+    .full-compare table {
+      width: 100%; min-width: 720px; border-collapse: collapse;
+      font-size: 13px;
+    }
+    .full-compare thead th {
+      text-align: center; padding: 16px 12px;
+      background: var(--bg-alt); font-size: 11px;
+      text-transform: uppercase; letter-spacing: 0.5px;
+      font-weight: 700; color: var(--text);
+      border-bottom: 2px solid var(--border);
+    }
+    .full-compare thead th:first-child { text-align: left; }
+    .full-compare thead th.highlight { background: rgba(122,154,126,0.12); color: var(--sage); }
+    .full-compare tbody td {
+      padding: 13px 12px; text-align: center;
+      border-bottom: 1px solid var(--border); color: var(--text2);
+    }
+    .full-compare tbody td:first-child {
+      text-align: left; font-weight: 600; color: var(--text); white-space: nowrap;
+    }
+    .full-compare tbody td.highlight { background: rgba(122,154,126,0.04); }
+    .full-compare .yes { color: var(--sage); font-weight: 700; }
+    .full-compare .partial { color: var(--gold); }
+    .full-compare .no { color: var(--accent); }
+
+    /* ── AI Coach Section ── */
+    .ai-section { position: relative; overflow: hidden; }
+    .ai-section::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at 30% 50%, rgba(122,154,126,0.06) 0%, transparent 70%),
+                  radial-gradient(ellipse at 70% 50%, rgba(74,101,128,0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .ai-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .ai-text h2 { margin-bottom: 16px; }
+    .ai-text .tagline { font-size: 16px; color: var(--text2); line-height: 1.8; margin-bottom: 24px; }
+    .ai-capabilities { list-style: none; margin-bottom: 28px; }
+    .ai-capabilities li {
+      padding: 8px 0; font-size: 14px; color: var(--text2);
+      display: flex; align-items: flex-start; gap: 10px;
+    }
+    .ai-capabilities li .dot { color: var(--sage); font-weight: 700; font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+    /* ── Chat Simulator ── */
+    .chat-sim {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+      max-width: 440px; margin: 0 auto;
+    }
+    .chat-header {
+      background: var(--blue); color: #FFF; padding: 14px 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .chat-avatar {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+    }
+    .chat-title { font-size: 14px; font-weight: 600; }
+    .chat-subtitle { font-size: 11px; opacity: 0.75; }
+    .chat-body {
+      padding: 20px; min-height: 320px;
+      display: flex; flex-direction: column; gap: 16px;
+      background: var(--bg);
+    }
+    .chat-msg {
+      max-width: 85%; padding: 12px 16px; border-radius: 16px;
+      font-size: 13px; line-height: 1.6;
+      opacity: 0; transform: translateY(8px);
+      animation: msgIn 0.35s ease forwards;
+    }
+    @keyframes msgIn { to { opacity: 1; transform: translateY(0); } }
+    .chat-msg.user {
+      align-self: flex-end; background: var(--accent); color: #FFF;
+      border-bottom-right-radius: 4px;
+    }
+    .chat-msg.ai {
+      align-self: flex-start; background: #FFF; color: var(--text);
+      border: 1px solid var(--border); border-bottom-left-radius: 4px;
+    }
+    .chat-msg.ai .label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--blue); margin-bottom: 4px; }
+    .chat-input-area {
+      padding: 14px 18px; border-top: 1px solid var(--border);
+      display: flex; gap: 8px; align-items: center; background: var(--bg-card);
+    }
+    .chat-input-area input {
+      flex: 1; padding: 12px 16px; border-radius: 24px;
+      border: 1px solid var(--border); background: var(--bg);
+      font-size: 13px; font-family: var(--bfont); color: var(--text2);
+    }
+    .chat-input-area .send-btn {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--blue); color: #FFF; border: none;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 16px; flex-shrink: 0;
+      transition: background 0.15s;
+    }
+    .chat-input-area .send-btn:hover { background: var(--blue-l); }
+    .chat-sim-cta {
+      text-align: center; padding: 12px;
+      background: var(--bg-alt);
+    }
+    .chat-sim-cta .btn { font-size: 13px; padding: 10px 24px; }
+    .chat-progress { display: flex; gap: 6px; justify-content: center; margin-top: 8px; }
+    .chat-progress .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--border); transition: background 0.2s;
+    }
+    .chat-progress .dot.active { background: var(--blue); }
+
+    /* ── Testimonials ── */
+    .testimonial-card .quote { font-size: 15px; font-style: italic; color: var(--text2); line-height: 1.8; margin-bottom: 20px; }
+    .testimonial-card .author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-card .author-avatar {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--sage); display: flex; align-items: center;
+      justify-content: center; font-size: 16px; color: #FFF; font-weight: 600;
+    }
+    .testimonial-card .author-name { font-size: 14px; font-weight: 600; }
+    .testimonial-card .author-role { font-size: 12px; color: var(--text3); }
+
+    /* ── About ── */
+    .about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .about-image {
+      aspect-ratio: 1; max-width: 400px;
+      background: linear-gradient(135deg, var(--sage-l), var(--blue-l));
+      border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 72px;
+    }
+    .about-text .eyebrow { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); margin-bottom: 12px; }
+    .about-text h2 { margin-bottom: 20px; }
+    .about-text p { color: var(--text2); font-size: 15px; line-height: 1.9; margin-bottom: 14px; }
+    .credentials { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .cred-badge { padding: 8px 16px; border-radius: 6px; background: var(--bg-alt); font-size: 13px; font-weight: 500; color: var(--text2); }
+
+    /* ── CTA Banner ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--blue), var(--sage));
+      border-radius: var(--radius); padding: 64px 32px;
+      text-align: center; color: #FFF;
+    }
+    .cta-banner h2 { color: #FFF; margin-bottom: 14px; }
+    .cta-banner p { font-size: 18px; opacity: 0.9; max-width: 480px; margin: 0 auto 36px; line-height: 1.8; }
+    .cta-banner .btn { background: #FFF; color: var(--blue); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .cta-banner .btn:hover { background: #F5F0E8; }
+
+    /* ── Footer ── */
+    footer { border-top: 1px solid var(--border); padding: 32px 0; text-align: center; }
+    footer p { color: var(--text3); font-size: 13px; }
+
+    /* ── Responsive ── */
+    @media (max-width: 1000px) {
+      .grid-4 { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 800px) {
+      .nav-links { overflow-x: auto; -webkit-overflow-scrolling: touch; gap: 16px; }
+      .grid-2, .grid-3, .grid-4, .about-inner, .ai-layout { grid-template-columns: 1fr; }
+      .compare-grid { grid-template-columns: 1fr; }
+      .about-image { max-width: 200px; margin: 0 auto; }
+      .hero h1 { font-size: 30px; }
+      .analogy-box { padding: 24px; }
+      .chat-sim { max-width: 100%; }
+    }
+    @media (max-width: 500px) {
+      .hero h1 { font-size: 26px; }
+      .hero p { font-size: 16px; }
+      .trust-items { gap: 20px; }
+    }
+
+    /* ── Reveal ── */
+    .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── Modal ── */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(6px); display: none;
+      align-items: center; justify-content: center; z-index: 1000;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 40px;
+      max-width: 480px; width: 90%; position: relative;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px;
+      background: none; border: none; color: var(--text3);
+      font-size: 20px; cursor: pointer;
+    }
+    .modal h2 { margin-bottom: 4px; }
+    .modal p.sub { color: var(--text2); margin-bottom: 24px; font-size: 15px; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label {
+      display: block; font-size: 12px; font-weight: 600;
+      color: var(--text3); text-transform: uppercase;
+      letter-spacing: 0.5px; margin-bottom: 6px;
+    }
+    .form-group input, .form-group textarea {
+      width: 100%; padding: 12px 16px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--bg);
+      color: var(--text); font-size: 15px; font-family: var(--bfont);
+    }
+    .form-group textarea { resize: vertical; }
+  </style>
+</head>
+<body>
+
+<!-- ── Nav ── -->
+<nav>
+  <div class="container">
+    <div class="logo">Growth & Harmony</div>
+    <div class="nav-links">
+      <a href="#why">Why It Works</a>
+      <a href="#compare">Compare</a>
+      <a href="#method">The Method</a>
+      <a href="#ai-coach">AI Coach</a>
+      <a href="#services">Services</a>
+      <a href="#results">Results</a>
+      <a href="#about">About</a>
+      <a href="#" class="btn btn-primary" onclick="openModal(); return false;" style="padding:10px 20px;font-size:13px;">Take Assessment</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<section class="hero" id="top">
+  <div class="container">
+    <p class="hero-eyebrow">Cognitive Function Coaching + 24/7 AI Support</p>
+    <h1>You've been trying to write<br>with your <span class="accent">left hand</span></h1>
+    <p>No amount of practice makes it feel natural. Most coaching hands you tools to get better at what drains you. This is different. This reveals which hand you were born to write with — then gives you a human coach AND a 24/7 AI coach to help you align your life and work with it.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn btn-primary btn-lg" onclick="openModal(); return false;">Discover Your Stack</a>
+      <a href="#why" class="btn btn-outline btn-lg">See Why It's Different</a>
+    </div>
+
+    <div class="analogy-box reveal">
+      <div class="label">The Core Insight</div>
+      <p class="quote">"Every other coach hands you tools. This hands you a mirror — and the mirror shows you that you've been trying to write with your left hand when you're right-handed. No amount of practice makes it feel natural. The fastest result isn't getting better at what drains you. It's discovering what doesn't drain you at all."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Trust Bar ── -->
+<div class="trust-bar reveal">
+  <div class="container">
+    <p class="label">Rooted in cognitive science, built for real change</p>
+    <div class="trust-items">
+      <div class="trust-item"><div class="icon">🧠</div><div class="title">Cognitive Function Analysis</div></div>
+      <div class="trust-item"><div class="icon">⚡</div><div class="title">Energy-Based Alignment</div></div>
+      <div class="trust-item"><div class="icon">🤖</div><div class="title">24/7 AI Coaching</div></div>
+      <div class="trust-item"><div class="icon">🔄</div><div class="title">Ongoing Human Coaching</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── WHY IT WORKS: The Problem ── -->
+<section class="alt reveal" id="why">
+  <div class="container">
+    <div class="section-header">
+      <h2>Why <span class="accent">traditional coaching</span> falls short</h2>
+      <p>Most coaching methods work on the surface. They're not wrong — they're just working on the wrong layer.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-col bad">
+        <h3 style="color:var(--accent)">✗ Behavior-Based Coaching</h3>
+        <div class="compare-item"><span class="icon">📋</span> Teaches you techniques to compensate for what drains you</div>
+        <div class="compare-item"><span class="icon">🔄</span> Works on habits and surface patterns — requires ongoing effort</div>
+        <div class="compare-item"><span class="icon">😮‍💨</span> Good at what you do, silent on why certain things always feel hard</div>
+        <div class="compare-item"><span class="icon">📏</span> Measures behavior change, not energy alignment</div>
+      </div>
+      <div class="compare-col good">
+        <h3 style="color:var(--sage)">✓ Architecture-Based Coaching</h3>
+        <div class="compare-item"><span class="icon">🧠</span> Reveals your cognitive wiring — the <em>structure</em> of how you think</div>
+        <div class="compare-item"><span class="icon">⚡</span> Aligns your work with your dominant functions — effortless once in place</div>
+        <div class="compare-item"><span class="icon">💡</span> Explains <em>why</em> — not just what — and the relief is immediate</div>
+        <div class="compare-item"><span class="icon">🎯</span> Measures function alignment — when work energizes instead of drains</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── THE COGNITIVE DIFFERENCE ── -->
+<section class="reveal">
+  <div class="container">
+    <div class="section-header">
+      <h2>The <span class="accent">cognitive difference</span></h2>
+      <p>You can be good at something that drains you. Most high-functioning people are. Here's the distinction no other method measures.</p>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:48px;">
+      <div class="distinction-card card">
+        <div class="big-icon">✅</div>
+        <h3>Competence</h3>
+        <p>What you're <em>good</em> at. You've built skills over decades. You can perform well at almost anything with enough practice — even functions that aren't your natural strengths.</p>
+        <p style="margin-top:12px;font-size:13px;color:var(--text3);">Every coaching method measures this. It's useful. It's not enough.</p>
+      </div>
+      <div class="distinction-card card" style="border-color:rgba(122,154,126,0.3);">
+        <div class="big-icon">⚡</div>
+        <h3>Alignment</h3>
+        <p>What <em>energizes</em> you. The functions you lead with — the ones that recharge you when you use them, that feel effortless, that you'd do for free. This is your native wiring.</p>
+        <p style="margin-top:12px;font-size:13px;color:var(--text3);">Only cognitive function stacking measures this. It's the difference that changes everything.</p>
+      </div>
+    </div>
+
+    <!-- Energy Table -->
+    <div class="card" style="overflow-x:auto;">
+      <h3 style="margin-bottom:8px;">The Energy Distinction</h3>
+      <p style="color:var(--text2);font-size:14px;margin-bottom:16px;">Two people can be equally <em>good</em> at the same thing. The difference is what it costs them.</p>
+      <table class="energy-table">
+        <tr><th></th><th>Dominant Function</th><th>Inferior Function</th></tr>
+        <tr><td><strong>Performance</strong></td><td>You're skilled at it</td><td>You might be skilled at it too</td></tr>
+        <tr><td><strong>Energy</strong></td><td class="check">✓ Recharges you</td><td class="cross">✗ Drains you — regardless of skill</td></tr>
+        <tr><td><strong>Feel</strong></td><td>Effortless, automatic</td><td>Requires focus, recovery time</td></tr>
+        <tr><td><strong>Long-term</strong></td><td>Sustainable indefinitely</td><td>Leads to burnout if dominant in your role</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY IT'S FASTER ── -->
+<section class="alt reveal" id="speed">
+  <div class="container">
+    <div class="section-header">
+      <h2>Why it works <span class="accent">faster</span></h2>
+      <p>Traditional coaching is an uphill grind. This removes the hill.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="color:var(--accent);margin-bottom:12px;">The Traditional Path</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;">
+          Identify limiting beliefs → reframe thought patterns → build new habits → practice consistently → maintain effort. 
+          Months of work. All aimed at getting better at something your wiring was never optimized for.
+        </p>
+      </div>
+      <div class="card" style="border-color:rgba(122,154,126,0.3);">
+        <h3 style="color:var(--sage);margin-bottom:12px;">The Cognitive Path</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;">
+          Map your stack → identify what energizes vs drains → align role accordingly. 
+          Most clients experience <strong>relief in the first session</strong> — because they finally understand <em>why</em> certain things have always felt like swimming upstream. The rest is structural adjustment, not behavioral maintenance.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY IT FEELS NATURAL ── -->
+<section class="reveal">
+  <div class="container">
+    <div class="section-header">
+      <h2>Why it feels <span class="accent">natural</span></h2>
+      <p>Other methods ask you to become something new. This reveals what was already there.</p>
+    </div>
+
+    <div class="grid-3" style="margin-bottom:48px;">
+      <div class="card problem-card">
+        <div class="emoji">🏋️</div>
+        <h3>Tony Robbins</h3>
+        <p style="color:var(--text2);">"Change your state. Rewrite your story. Become unstoppable."<br><br><em>Powerful. But it asks you to override your natural wiring with willpower.</em></p>
+      </div>
+      <div class="card problem-card">
+        <div class="emoji">🧩</div>
+        <h3>StrengthsFinder</h3>
+        <p style="color:var(--text2);">"Here are your top 5 strengths. Build your role around them."<br><br><em>Useful. But it measures what you're good at — not what energizes you.</em></p>
+      </div>
+      <div class="card problem-card" style="border-color:rgba(122,154,126,0.3);">
+        <div class="emoji">🧬</div>
+        <h3>This Method</h3>
+        <p style="color:var(--text2);">"Here's how your mind is wired. Here's what it's optimized for. Let's align your work accordingly."<br><br><em>No override required. The alignment <strong>is</strong> the result.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FULL COMPARISON TABLE ── -->
+<section class="alt reveal" id="compare">
+  <div class="container">
+    <div class="section-header">
+      <h2>How <span class="accent">this method</span> compares</h2>
+      <p>A direct comparison across the coaching landscape. See exactly where Growth & Harmony is different.</p>
+    </div>
+
+    <div class="card" style="padding:24px;">
+      <div class="full-compare">
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th class="highlight">🧬 Growth & Harmony</th>
+              <th>🏋️ Tony Robbins</th>
+              <th>🧩 StrengthsFinder</th>
+              <th>🧠 CBT</th>
+              <th>👔 M. Goldsmith</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Works on</td>
+              <td class="highlight">Cognitive architecture</td>
+              <td>Emotional state & beliefs</td>
+              <td>Behavioral strengths</td>
+              <td>Thought patterns</td>
+              <td>Behavioral habits</td>
+            </tr>
+            <tr>
+              <td>Speed to relief</td>
+              <td class="highlight yes">First session</td>
+              <td>Weeks–months</td>
+              <td>After debrief</td>
+              <td>8–20 sessions</td>
+              <td>6–12 months</td>
+            </tr>
+            <tr>
+              <td>Effort to maintain</td>
+              <td class="highlight yes">Low — structural</td>
+              <td class="partial">High — willpower</td>
+              <td>Moderate</td>
+              <td class="partial">High — daily practice</td>
+              <td class="partial">High — ongoing</td>
+            </tr>
+            <tr>
+              <td>Root cause treatment</td>
+              <td class="highlight yes">✓ Architecture level</td>
+              <td class="no">✗ Symptom level</td>
+              <td class="partial">Partial</td>
+              <td class="no">✗ Symptom level</td>
+              <td class="no">✗ Symptom level</td>
+            </tr>
+            <tr>
+              <td>Feels natural</td>
+              <td class="highlight yes">✓ Works with wiring</td>
+              <td class="no">✗ Requires override</td>
+              <td class="partial">Partial</td>
+              <td class="no">✗ Requires effort</td>
+              <td class="no">✗ Requires effort</td>
+            </tr>
+            <tr>
+              <td>Measures energy alignment</td>
+              <td class="highlight yes">✓ Core metric</td>
+              <td class="no">✗ Not measured</td>
+              <td class="no">✗ Not measured</td>
+              <td class="no">✗ Not measured</td>
+              <td class="no">✗ Not measured</td>
+            </tr>
+            <tr>
+              <td>24/7 support</td>
+              <td class="highlight yes">✓ AI coach included</td>
+              <td class="no">✗ Events only</td>
+              <td class="no">✗ None</td>
+              <td class="no">✗ Sessions only</td>
+              <td class="no">✗ Sessions only</td>
+            </tr>
+            <tr>
+              <td>Sustainability</td>
+              <td class="highlight yes">Permanent — structural</td>
+              <td>Requires maintenance</td>
+              <td>Requires revisiting</td>
+              <td>Requires maintenance</td>
+              <td>Requires maintenance</td>
+            </tr>
+            <tr>
+              <td>Cost (typical)</td>
+              <td class="highlight">$29–997</td>
+              <td>$650–4,995</td>
+              <td>$20–89</td>
+              <td>$100–250/session</td>
+              <td>$2,500–6,000/mo</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:20px;font-size:13px;color:var(--text3);text-align:center;font-style:italic;">Traditional methods aren't wrong. They just work on the surface layer. We work on the architecture underneath — where the surface problems originate.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── ROOT CAUSE VS SYMPTOM ── -->
+<section class="reveal" id="root">
+  <div class="container">
+    <div class="section-header">
+      <h2><span class="accent">Root cause</span> vs. symptom</h2>
+      <p>Traditional coaching treats the symptom. This treats the architecture.</p>
+    </div>
+
+    <div class="card" style="overflow-x:auto;">
+      <table class="root-table">
+        <tr><th>Symptom</th><th>Traditional Fix</th><th class="root">Root Cause (Cognitive)</th></tr>
+        <tr><td>Burnout</td><td>Better boundaries, self-care routines</td><td class="root">Ni-dom spending all day in Se work — draining every hour</td></tr>
+        <tr><td>"I'm not confident"</td><td>Affirmations, exposure therapy</td><td class="root">Strong Ti, but role only values Fe expression — your strength is invisible</td></tr>
+        <tr><td>Career dissatisfaction</td><td>"Find your passion" exercises</td><td class="root">Stack built for strategy and vision, but role is pure execution</td></tr>
+        <tr><td>Team friction</td><td>Communication training</td><td class="root">Te-dom manager optimizing an Fi-dom's values-driven work — structural mismatch</td></tr>
+        <tr><td>Procrastination</td><td>Time management, accountability</td><td class="root">Ne-dom forced into linear, sequential work — the format fights the function</td></tr>
+      </table>
+      <p style="margin-top:20px;font-size:14px;color:var(--text3);font-style:italic;">Traditional fixes work — but they require ongoing maintenance. Cognitive alignment is structural: once you're in the right role for your stack, the problem stops existing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── THE METHOD ── -->
+<section class="alt reveal" id="method">
+  <div class="container">
+    <div class="section-header">
+      <h2>How <span class="accent">The Stack Method</span> works</h2>
+      <p>Three steps. No vague advice. No "find your passion" platitudes.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="method-step">
+        <div class="step-num">1</div>
+        <h3>Map your cognitive wiring</h3>
+        <p>Take our multi-method assessment — 32 forced-choice pairings, behavioral frequency, stress patterns, and energy profiling. Not "what's your type." What's your <em>function stack</em> — the ordered hierarchy of how your mind actually processes, decides, and creates.</p>
+      </div>
+      <div class="method-step">
+        <div class="step-num">2</div>
+        <h3>Discover what energizes vs. drains</h3>
+        <p>We identify your dominant and auxiliary functions (where your real talent lives) vs. your tertiary and inferior (what costs you energy). Most people discover strengths they never knew they had — because those strengths were never <em>asked for</em> in their current role.</p>
+      </div>
+      <div class="method-step">
+        <div class="step-num">3</div>
+        <h3>Align your life and work with your wiring</h3>
+        <p>Build a concrete development plan that puts your dominant functions to work. Whether that means shifting your role, restructuring how you spend your days, or doubling down where you already thrive — you'll have a map. And your AI coach is there 24/7 to keep you on it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── AI COACH ── -->
+<section class="ai-section reveal" id="ai-coach">
+  <div class="container">
+    <div class="section-header">
+      <h2>Meet your <span class="blue">AI Coach</span></h2>
+      <p>The insight happens in session. The hard moments happen at 10pm on a Tuesday. Your AI coach bridges the gap.</p>
+    </div>
+
+    <div class="ai-layout">
+      <div class="ai-text">
+        <h2 style="font-size:28px;">She knows your stack.<br>She's there <span class="blue">24/7</span>.</h2>
+        <p class="tagline">Take the assessment, and your AI coach knows your cognitive function hierarchy — your dominant, auxiliary, tertiary, and inferior functions. She can spot patterns, recognize when you're in a function mismatch, and guide you back to alignment. Any time. Any day.</p>
+
+        <ul class="ai-capabilities">
+          <li><span class="dot">•</span> <strong>Daily check-ins</strong> — "How did your energy feel today — energized or drained? What were you doing?"</li>
+          <li><span class="dot">•</span> <strong>Pattern recognition</strong> — "You've mentioned feeling depleted after team meetings three times this week. That's Ni-dom doing heavy Fe work. Let's talk about how to shift that."</li>
+          <li><span class="dot">•</span> <strong>Function-specific guidance</strong> — "As a Ti-dom, your strength is deep analysis. Here's a 5-minute exercise to reconnect with that when you're stuck in execution mode."</li>
+          <li><span class="dot">•</span> <strong>Accountability</strong> — "You set a goal to spend 2 hours on strategic work this week. Your energy data says Tuesday morning is your peak. Want me to block that?"</li>
+          <li><span class="dot">•</span> <strong>Crisis support</strong> — "You sound frustrated. Let's walk through this together: is this a function mismatch, a temporary stressor, or something deeper?"</li>
+          <li><span class="dot">•</span> <strong>Voice calls coming soon</strong> — Call your AI coach through Vox. Talk through what's happening. She knows your stack and responds in real time.</li>
+        </ul>
+
+        <a href="#services" class="btn btn-primary btn-lg">Start with AI Coaching — $29/mo</a>
+      </div>
+
+      <!-- Chat Simulator -->
+      <div class="chat-sim" id="chatSim">
+        <div class="chat-header">
+          <div class="chat-avatar">🌿</div>
+          <div>
+            <div class="chat-title">Growth & Harmony AI</div>
+            <div class="chat-subtitle">Online · Knows your cognitive stack</div>
+          </div>
+        </div>
+        <div class="chat-body" id="chatBody">
+          <div class="chat-msg ai">
+            <div class="label">AI Coach</div>
+            Hey there. I've got your cognitive stack pulled up — Ni-dom, Fe-aux. What's on your mind tonight?
+          </div>
+        </div>
+        <div class="chat-input-area">
+          <input type="text" value="I had back-to-back meetings all day and I'm completely drained..." readonly id="chatInput">
+          <button class="send-btn" onclick="advanceChat()" id="chatSend">→</button>
+        </div>
+        <div class="chat-sim-cta">
+          <button class="btn btn-outline" onclick="advanceChat()" style="border-color:var(--blue);color:var(--blue);">Try a conversation →</button>
+        </div>
+        <div class="chat-progress" id="chatProgress">
+          <div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="alt reveal" id="results">
+  <div class="container">
+    <div class="section-header">
+      <h2>What changes when you <span class="accent">align your wiring</span></h2>
+    </div>
+
+    <div class="grid-3">
+      <div class="card testimonial-card">
+        <p class="quote">"I was a marketing director for 8 years — always good at it, always exhausted. The assessment showed my dominant function is introverted thinking. I was spending 90% of my day in extraverted feeling mode. I shifted to strategy. The burnout disappeared. Not gradually — it just stopped, because I stopped fighting my wiring."</p>
+        <div class="author">
+          <div class="author-avatar">M</div>
+          <div>
+            <div class="author-name">Michael R.</div>
+            <div class="author-role">Strategy Lead, former Marketing Director</div>
+          </div>
+        </div>
+      </div>
+      <div class="card testimonial-card">
+        <p class="quote">"I thought I was scattered and unfocused. Turns out my Ne is dominant — I'm wired for exploration and connection-making, not linear execution. Knowing that changed how I structure my days and the kind of work I say yes to. It wasn't a flaw. It was a function I was supposed to lead with."</p>
+        <div class="author">
+          <div class="author-avatar">J</div>
+          <div>
+            <div class="author-name">Jessica T.</div>
+            <div class="author-role">Creative Director</div>
+          </div>
+        </div>
+      </div>
+      <div class="card testimonial-card">
+        <p class="quote">"We assessed our 12-person team and discovered our ops manager had dominant Ni — she'd been doing process work when she should have been doing vision work. We restructured. Our efficiency jumped 40% and she's never been happier. You can't fix a role mismatch with motivation."</p>
+        <div class="author">
+          <div class="author-avatar">D</div>
+          <div>
+            <div class="author-name">David K.</div>
+            <div class="author-role">Founder, Tech Services Firm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="reveal" id="services">
+  <div class="container">
+    <div class="section-header">
+      <h2>Coaching that <span class="accent">fits where you are</span></h2>
+      <p>From AI-guided self-discovery to full human coaching and team transformation.</p>
+    </div>
+
+    <div class="grid-4">
+      <!-- AI Coach -->
+      <div class="service-card ai-featured">
+        <span class="service-tag" style="background:rgba(74,101,128,0.1);color:var(--blue);">AI-Powered</span>
+        <h3>The AI Coach</h3>
+        <p class="desc">Take the assessment, get paired with an AI coach that knows your cognitive stack. Chat 24/7. Daily check-ins. Pattern recognition. Work at your own pace.</p>
+        <div class="price">$29<span>/mo</span></div>
+        <ul class="service-features">
+          <li>Full cognitive function assessment</li>
+          <li>AI coach that knows your stack</li>
+          <li>24/7 unlimited chat access</li>
+          <li>Daily energy check-ins</li>
+          <li>Pattern recognition & guidance</li>
+          <li>Voice calls (coming soon via Vox)</li>
+        </ul>
+        <a href="#" class="btn btn-primary" onclick="openModal(); return false;" style="width:100%;justify-content:center;background:var(--blue);">Start AI Coaching</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-tag">Self-Discovery</span>
+        <h3>The Assessment</h3>
+        <p class="desc">Complete cognitive function mapping with a 60-minute human debrief. Walk away knowing your dominant functions, your blind spots, and where you've been working against your wiring.</p>
+        <div class="price">$197</div>
+        <ul class="service-features">
+          <li>Full cognitive function assessment</li>
+          <li>60-minute analysis session</li>
+          <li>Personalized function stack report</li>
+          <li>Role-alignment recommendations</li>
+          <li>1 month AI coach included</li>
+        </ul>
+        <a href="#" class="btn btn-primary" onclick="openModal(); return false;" style="width:100%;justify-content:center;">Start Assessment</a>
+      </div>
+
+      <div class="service-card featured">
+        <span class="service-tag">Transformation</span>
+        <h3>The Alignment</h3>
+        <p class="desc">6 sessions over 3 months. We map your wiring, identify where you're misaligned, and build a concrete plan to shift your life and work toward what you're actually built for.</p>
+        <div class="price">$997</div>
+        <ul class="service-features">
+          <li>Everything in The Assessment</li>
+          <li>6 coaching sessions (bi-weekly)</li>
+          <li>Personalized development plan</li>
+          <li>Role & career alignment strategy</li>
+          <li>Between-session text/email access</li>
+          <li>AI coach included for 3 months</li>
+          <li>Final scouting report with progress metrics</li>
+        </ul>
+        <a href="#" class="btn btn-primary" onclick="openModal(); return false;" style="width:100%;justify-content:center;">Begin Coaching</a>
+      </div>
+
+      <div class="service-card">
+        <span class="service-tag">Organization</span>
+        <h3>The Harmony</h3>
+        <p class="desc">For businesses. We assess your entire team's cognitive wiring and redesign roles so everyone works from their strengths.</p>
+        <div class="price">Custom</div>
+        <ul class="service-features">
+          <li>Team-wide cognitive assessments</li>
+          <li>Role-stack alignment analysis</li>
+          <li>Leadership workshop</li>
+          <li>Ongoing organizational coaching</li>
+          <li>Team AI coach for all members</li>
+        </ul>
+        <a href="#" class="btn btn-outline" onclick="openModal(); return false;" style="width:100%;justify-content:center;">Inquire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section class="alt reveal" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-image">🌿</div>
+      <div class="about-text">
+        <p class="eyebrow">About the practice</p>
+        <h2>Coaching built on <span class="accent">how minds actually work</span></h2>
+        <p>This isn't another "find your passion" framework built on vague intuition. It's grounded in Jungian cognitive function theory — the same architecture used in clinical psychology, leadership development, and organizational design.</p>
+        <p>Every person has a cognitive function stack: eight mental processes ordered by preference and energy cost — from the one that recharges you, to the one that drains you no matter how skilled you are at it. Most people spend their entire career using functions 3 and 4 while functions 1 and 2 — where their real talent lives — go untapped.</p>
+        <p>That's what we fix. Not by changing who you are. By revealing what was already there — and finally putting it to work. With a human coach for the deep work, and an AI coach for the daily reinforcement. Both speaking the same language: your cognitive stack.</p>
+        <div class="credentials">
+          <span class="cred-badge">🧠 MBTI Certified</span>
+          <span class="cred-badge">📋 Cognitive Function Analysis</span>
+          <span class="cred-badge">🏢 Organizational Design</span>
+          <span class="cred-badge">🎯 8+ Years Coaching</span>
+          <span class="cred-badge">🤖 AI Coaching Pioneer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="cta-section reveal">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>You're not burned out.<br>You might just be in the wrong role for your wiring.</h2>
+      <p>Take the assessment. Discover your cognitive function stack. Start working <em>with</em> your mind instead of against it — supported by human and AI coaching, 24/7.</p>
+      <a href="#" class="btn btn-lg" onclick="openModal(); return false;">Discover Your Stack</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <p>© 2026 Growth & Harmony Coaching. Built on real cognitive science. Grounded in real results.</p>
+  </div>
+</footer>
+
+<!-- ── Contact Modal ── -->
+<div class="modal-overlay" id="contactModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h2>Let's talk</h2>
+    <p class="sub">Tell me a little about where you are and what you're looking for.</p>
+    <form onsubmit="return submitContact(event)">
+      <div class="form-group">
+        <label>Name *</label>
+        <input type="text" id="contactName" required placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" id="contactEmail" required placeholder="you@email.com">
+      </div>
+      <div class="form-group">
+        <label>What brings you here?</label>
+        <textarea id="contactNote" rows="3" placeholder="I'm feeling stuck in my role and want to understand why..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;" id="contactBtn">Send Message</button>
+      <p id="contactMsg" style="text-align:center;margin-top:12px;font-size:14px;"></p>
+    </form>
+  </div>
+</div>
+
+<script>
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Modal
+  function openModal() { document.getElementById('contactModal').classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeModal() { document.getElementById('contactModal').classList.remove('open'); document.body.style.overflow = ''; }
+  document.getElementById('contactModal').addEventListener('click', function(e) { if (e.target === this) closeModal(); });
+
+  function submitContact(e) {
+    e.preventDefault();
+    const btn = document.getElementById('contactBtn'), msg = document.getElementById('contactMsg');
+    btn.disabled = true; btn.textContent = 'Sending...'; msg.textContent = '';
+    setTimeout(() => {
+      msg.style.color = 'var(--sage)'; msg.textContent = 'Message received. We\'ll follow up within 24 hours.';
+      btn.textContent = 'Sent ✓';
+      setTimeout(() => { closeModal(); btn.textContent = 'Send Message'; btn.disabled = false; }, 2500);
+    }, 800);
+    return false;
+  }
+
+  // ── AI Chat Simulator ──
+  const chatScript = [
+    { type: 'user', text: "I had back-to-back meetings all day and I'm completely drained..." },
+    { type: 'ai',  text: "Let me look at your stack. You're Ni-dominant — that means your brain is optimized for deep, future-focused thinking. Back-to-back meetings force you into Se mode: reacting to immediate inputs, processing on the fly, no time to synthesize. That's your fourth function. Of course you're drained — you spent the day in the function that costs you the most energy." },
+    { type: 'user', text: "So it's not that I'm bad at meetings... it's that they cost me more?" },
+    { type: 'ai',  text: "Exactly. You might be great in meetings — Ni-doms often are. The insight is sharp. But every hour in reactive mode pulls from the same energy reserve. Compare that to a Te-dom: they'd finish those same meetings energized, because extraverted thinking IS their dominant function. Same activity, completely different energy cost. You're not broken — you're just in the wrong mode for your wiring." },
+    { type: 'user', text: "What should I do differently tomorrow?" },
+    { type: 'ai',  text: "Three things. One: block your morning for synthesis work — that's your Ni sweet spot, and it'll recharge you before anything else. Two: cap meetings at 3 per day and cluster them in the afternoon when your energy is naturally lower anyway. Three: take 10 minutes after each meeting to process solo — Ni needs integration time. Try that tomorrow and check in with me at the end of the day. I'll track your energy pattern across the week." },
+  ];
+
+  let chatStep = 0;
+
+  function advanceChat() {
+    if (chatStep >= chatScript.length) {
+      // Restart
+      chatStep = 0;
+      const body = document.getElementById('chatBody');
+      body.innerHTML = '';
+      const first = chatScript[0];
+      addMessage(first.type, first.text);
+      document.getElementById('chatInput').value = chatScript[1].type === 'user' ? chatScript[1].text : '';
+      updateProgress();
+      return;
+    }
+
+    const msg = chatScript[chatStep];
+    addMessage(msg.type, msg.text);
+    chatStep++;
+
+    // Update input placeholder for next message
+    if (chatStep < chatScript.length && chatScript[chatStep].type === 'user') {
+      document.getElementById('chatInput').value = chatScript[chatStep].text;
+    } else if (chatStep >= chatScript.length) {
+      document.getElementById('chatInput').value = 'Try another conversation?';
+    }
+
+    updateProgress();
+  }
+
+  function addMessage(type, text) {
+    const body = document.getElementById('chatBody');
+    const div = document.createElement('div');
+    div.className = 'chat-msg ' + type;
+    if (type === 'ai') {
+      div.innerHTML = '<div class="label">AI Coach</div>' + text;
+    } else {
+      div.textContent = text;
+    }
+    body.appendChild(div);
+    body.scrollTop = body.scrollHeight;
+  }
+
+  function updateProgress() {
+    const dots = document.querySelectorAll('#chatProgress .dot');
+    dots.forEach((d, i) => {
+      d.classList.toggle('active', i <= chatStep && chatStep < chatScript.length);
+    });
+  }
+</script>
+
+</body>
+</html>
